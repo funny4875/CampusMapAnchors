@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.msi
+*.campusmap
+pdf_page_*.png
+reference_large.png
+detail.png
+草案說明.txt
+installer.wxs
+*.wixpdb
+CampusMapAnchors.spec
